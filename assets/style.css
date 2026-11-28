@@ -1,0 +1,264 @@
+
+/* =================================
+   CEAMS - MAIN STYLESHEET
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* HEADINGS */
+
+h1 {
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #1e293b;
+}
+
+h3 {
+    color: #1d4ed8;
+}
+
+/* CONTAINERS */
+
+.container {
+    width: 92%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.dashboard {
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* FORMS */
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+/* BUTTONS */
+
+button {
+    padding: 12px 20px;
+    margin-top: 10px;
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* LINKS */
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard-card {
+    margin: 20px 0;
+    padding: 22px;
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.dashboard-card h2 {
+    font-size: 28px;
+    color: #1d4ed8;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+}
+
+th {
+    background: #1d4ed8;
+    color: white;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* TABLE ACTION BUTTONS */
+
+td button {
+    width: auto;
+    margin: 5px 0;
+}
+
+/* MESSAGES */
+
+.message {
+    color: #166534;
+    background: #dcfce7;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+.error {
+    color: #b91c1c;
+    background: #fee2e2;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+/* LOGOUT */
+
+.logout {
+    display: inline-block;
+    background: #dc2626;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.logout:hover {
+    background: #991b1b;
+    text-decoration: none;
+}
+
+/* QR CODE IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .container,
+    .dashboard {
+        width: 95%;
+        margin: 20px auto;
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-card {
+        padding: 16px;
+        margin: 15px 0;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        padding: 9px;
+        font-size: 13px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .container,
+    .dashboard {
+        width: 96%;
+        padding: 14px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 14px;
+    }
+}
